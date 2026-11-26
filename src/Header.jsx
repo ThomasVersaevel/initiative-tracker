@@ -14,8 +14,8 @@ import "./Header.css";
 import { AccountControl } from "./AccountControl";
 
 const pageLinks = [
-  { page: "characters", label: "Characters", icon: faUsers },
   { page: "initiative-tracker", label: "Initiative Tracker", icon: faListCheck },
+  { page: "characters", label: "Characters", icon: faUsers },
   { page: "stat-block-builder", label: "Stat Block Builder", icon: faFileLines },
   { page: "token-stamp", label: "Token Stamp", icon: faStamp },
   {

@@ -22,7 +22,7 @@ const PAGE_IDS = [
 ];
 
 const PAGE_BY_PATH = {
-  "/": "characters",
+  "/": "initiative-tracker",
   ...Object.fromEntries(PAGE_IDS.map((pageId) => [`/${pageId}`, pageId])),
 };
 
@@ -50,7 +50,7 @@ function App() {
     ? "character-sheet"
     : isKnownPath
       ? PAGE_BY_PATH[pathname]
-      : "characters";
+      : "initiative-tracker";
 
   useEffect(() => {
     ensureAnonymousSession();
@@ -108,7 +108,7 @@ function App() {
 
   useEffect(() => {
     if (!isKnownPath) {
-      navigate("/characters", { replace: true });
+      navigate("/initiative-tracker", { replace: true });
     }
   }, [isKnownPath, navigate]);
 
