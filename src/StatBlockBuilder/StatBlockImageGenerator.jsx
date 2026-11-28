@@ -163,20 +163,20 @@ const StatBlockImageGenerator = forwardRef(function StatBlockImageGenerator(
 				{(statBlock.abilities.abilities.length > 0 || statBlock.legendary) && <div className="stat-block-image-abilities">
 					<h2>Abilities</h2>
 					{statBlock.legendary && statBlock.legendaryDetails.resistances.map((resistance) => (
-						<p key={resistance.id}>
+						<div className="stat-block-image-item" key={resistance.id}>
 							<strong className="accent-color">Legendary Resistance</strong>; <strong>{resistance.amount}/day</strong>{" "}
 							<FormattedText
 								text={resistance.description}
 								name={statBlock.name}
 								amount={resistance.amount}
 							/>
-						</p>
+						</div>
 					))}
 						{statBlock.abilities.abilities.map((ability) => (
-						<p key={ability.id}>
+						<div className="stat-block-image-item" key={ability.id}>
 							<strong className="accent-color">{ability.name || "Unnamed ability"}.</strong>{" "}
 							<FormattedText text={ability.description} name={statBlock.name} />
-						</p>
+						</div>
 					))}
 				</div>}
 
@@ -193,28 +193,28 @@ const StatBlockImageGenerator = forwardRef(function StatBlockImageGenerator(
 						</p>
 					)}
 				{statBlock.attacks.attacks.map((attack) => (
-					<p key={attack.id}>
+						<div className="stat-block-image-item" key={attack.id}>
 						<strong className="accent-color">{attack.name || "Unnamed action"}.</strong>{" "}
 						<FormattedText text={attack.description} name={statBlock.name} />
-					</p>
+						</div>
 				))}
 				</div>}
 				{statBlock.bonusActions.length > 0 && <div className="stat-block-image-bonus-actions">
 				{statBlock.bonusActions.length > 0 && <h2>Bonus Actions</h2>}
 				{statBlock.bonusActions.map((action) => (
-					<p key={action.id}>
+					<div className="stat-block-image-item" key={action.id}>
 						<strong className="accent-color"><em>{action.name || "Unnamed bonus action"}.</em></strong>{" "}
 						<FormattedText text={action.description} name={statBlock.name} />
-					</p>
+					</div>
 				))}
 				</div>}
 				{statBlock.reactions.length > 0 && <div className="stat-block-image-reactions">
 				{statBlock.reactions.length > 0 && <h2>Reactions</h2>}
 				{statBlock.reactions.map((reaction) => (
-					<p key={reaction.id}>
+					<div className="stat-block-image-item" key={reaction.id}>
 						<strong className="accent-color"><em>{reaction.name || "Unnamed reaction"}.</em></strong>{" "}
 						<FormattedText text={reaction.description} name={statBlock.name} />
-					</p>
+					</div>
 				))}
 				</div>}
 				{statBlock.legendary && statBlock.legendaryDetails.actions.length > 0 && (
@@ -224,10 +224,10 @@ const StatBlockImageGenerator = forwardRef(function StatBlockImageGenerator(
 							<small>{statBlock.legendaryDetails.uses} per round</small>
 						</div>
 						{statBlock.legendaryDetails.actions.map((action) => (
-							<p key={action.id}>
+							<div className="stat-block-image-item" key={action.id}>
 								<strong className="accent-color"><em>{action.name || "Unnamed action"}.</em></strong>{" "}
 								<FormattedText text={action.description} name={statBlock.name} />
-							</p>
+							</div>
 						))}
 					</div>
 				)}
@@ -238,10 +238,10 @@ const StatBlockImageGenerator = forwardRef(function StatBlockImageGenerator(
 							<small>{statBlock.lairDetails.uses} per round · At initiative count {statBlock.lairDetails.initiativeCount}</small>
 						</div>
 						{statBlock.lairDetails.actions.map((action) => (
-							<p key={action.id}>
+							<div className="stat-block-image-item" key={action.id}>
 								<strong className="accent-color"><em>{action.name || "Unnamed action"}.</em></strong>{" "}
 								<FormattedText text={action.description} name={statBlock.name} />
-							</p>
+							</div>
 						))}
 					</div>
 				)}
