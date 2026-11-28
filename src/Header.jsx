@@ -4,7 +4,6 @@ import {
   faBars,
   faDiceD20,
   faChevronDown,
-  faAddressCard,
   faFileLines,
   faListCheck,
   faStamp,
@@ -15,15 +14,10 @@ import { AccountControl } from "./AccountControl";
 
 const pageLinks = [
   { page: "initiative-tracker", label: "Initiative Tracker", icon: faListCheck },
-  { page: "characters", label: "Characters", icon: faUsers },
   { page: "stat-block-builder", label: "Stat Block Builder", icon: faFileLines },
-  { page: "token-stamp", label: "Token Stamp", icon: faStamp },
-  {
-    page: "character-sheet-editor",
-    label: "Character Sheet Editor",
-    icon: faAddressCard,
-  },
   { page: "dice-studio", label: "Dice Studio", icon: faDiceD20 },
+  { page: "token-stamp", label: "Token Stamp", icon: faStamp },
+  { page: "characters", label: "Characters", icon: faUsers },
 ];
 
 export function NavigationMenu({ setPage }) {
