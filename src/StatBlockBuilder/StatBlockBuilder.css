@@ -260,11 +260,43 @@
   margin: 3px 0;
 }
 
+.stat-block-image-item {
+  margin: 10px 0;
+}
+
+.initiative-tracker-stat-block-image .stat-block-image-item {
+  margin: 3px 0;
+}
+
 .stat-block-image-abilities,
 .stat-block-image-actions,
 .stat-block-image-bonus-actions,
 .stat-block-image-reactions {
   border-top: 3px solid var(--accent-color);
+}
+
+.stat-block-text-list {
+  margin: 0.25em 0;
+  padding-left: 1.5em;
+}
+
+.stat-block-text-checkbox-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.stat-block-text-checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4em;
+}
+
+.stat-block-text-checkbox {
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  margin: 0.2em 0 0;
+  accent-color: var(--accent-color);
 }
 
 .resize-handle {
@@ -463,8 +495,8 @@
   border-top: 3px solid var(--accent-color);
 }
 
-.stat-block-image-legendary-actions .stat-block-section-heading + p,
-.stat-block-image-lair-actions .stat-block-section-heading + p {
+.stat-block-image-legendary-actions .stat-block-section-heading + .stat-block-image-item,
+.stat-block-image-lair-actions .stat-block-section-heading + .stat-block-image-item {
   margin-top: 0;
 }
 
